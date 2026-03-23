@@ -1,0 +1,48 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eae1f8;
+    color: #333;
+}
+
+header{
+    background: #7b2cbf;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+.hero {
+    padding: 40px 20px;
+    text-align: center;
+}
+.hero h2{
+    color: #5a189a;
+}
+.btn{
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #9d4edd;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0,3s;
+}
+.btn:hover{
+    background: #7b2cbf;
+}
+.info{
+    background: #e0aaff;
+    padding: 30px 20px;
+    text-align: center;
+}
+.contato {
+    padding: 40px 20px;
+    text-align: center;
+}
+footer{
+    background: #3c096c;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
